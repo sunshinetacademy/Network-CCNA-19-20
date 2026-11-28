@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sunshine T Academy — Networking Course Lectures 19 and 20">
+<title>Sunshine T Academy | Networking 19 & 20</title>
+<style>
+:root{--navy:#101b35;--blue:#2563eb;--cyan:#20bfd5;--gold:#f5b942;--ink:#172033;--muted:#64748b;--bg:#f3f7fc;--line:#dce5f0;--green:#0d9872}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+.wrap{width:min(1080px,calc(100% - 30px));margin:auto}.hero{color:#fff;padding:45px 0;background:radial-gradient(circle at 15% 15%,#2858a6 0,transparent 32%),linear-gradient(125deg,#0b1429,#142b52 65%,#10475b)}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:25px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,var(--gold),#ff8a42);display:grid;place-items:center;color:#14213b;font-weight:900;font-size:25px}.brand small{display:block;color:#c9d9f4}.tag{display:inline-block;border:1px solid #ffffff44;background:#ffffff17;border-radius:30px;padding:4px 12px;font-size:12px;color:#eaf5ff}.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.3;margin:12px 0}.hero p{color:#d7e5fb;max-width:780px;margin:0}
+nav{position:sticky;top:0;z-index:4;background:#fffffff2;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:8px;overflow:auto;padding:9px 0}nav a{text-decoration:none;white-space:nowrap;padding:7px 13px;border-radius:9px;color:#334155;font-size:14px}nav a:hover{background:#eaf2ff;color:var(--blue)}
+main{padding:28px 0 55px}.panel,.lesson{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 30px #18365c09;margin-bottom:23px;overflow:hidden}.panel{padding:22px}.panel h2{margin:0 0 8px;color:var(--navy)}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px;margin:14px 0}.tile{background:#f7faff;border:1px solid #e1eaf6;border-radius:14px;padding:15px}.tile b{display:block;color:#17418b;margin-bottom:4px}.lesson-head{padding:25px;background:linear-gradient(110deg,#eaf2ff,#f5fbff);border-bottom:1px solid var(--line)}.num{color:var(--blue);font-weight:bold;font-size:13px}.lesson-head h2{direction:ltr;text-align:right;color:var(--navy);font-size:clamp(23px,4vw,34px);margin:4px 0}.lesson-head p{margin:0;color:#53657d}.content{padding:23px}.content h3{font-size:20px;color:var(--navy);margin:25px 0 8px}.content h3:first-child{margin-top:0}.content p{margin:8px 0}.ltr{direction:ltr;unicode-bidi:embed;display:inline-block;font-family:Arial,sans-serif}
+.callout{border-right:4px solid var(--cyan);background:#effbff;padding:13px 16px;border-radius:10px;margin:15px 0}.warning{border-color:var(--gold);background:#fff9e9}.good{border-color:var(--green);background:#effbf6}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}th,td{border:1px solid var(--line);padding:10px;text-align:right;vertical-align:top}th{background:#eef4fc;color:#18345f}
+.flow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:17px 0}.flow span{background:#10284d;color:white;padding:9px 13px;border-radius:9px;direction:ltr}.flow i{font-style:normal;color:var(--blue);font-weight:bold}
+.code{direction:ltr;text-align:left;background:#0d172b;color:#d7e7ff;padding:15px;border-radius:12px;overflow:auto;font:14px/1.8 Consolas,monospace;white-space:pre}
+.quiz{background:#f8faff;border:1px solid var(--line);padding:16px;border-radius:14px}.quiz ol{padding-right:22px}.pill{display:inline-block;background:#eaf2ff;color:#17418b;border-radius:30px;padding:3px 10px;font-size:12px;margin:3px}
+footer{background:#101b35;color:#d8e4f6;text-align:center;padding:26px 15px}footer b{color:#fff}
+@media(max-width:600px){.hero{padding:30px 0}.content{padding:16px}.lesson-head{padding:19px}table{font-size:12px}th,td{padding:7px}}
+@media print{nav{position:static}.lesson{break-inside:avoid;box-shadow:none}.hero{print-color-adjust:exact}body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+ <div class="brand"><div class="logo">S</div><div><strong>Sunshine T Academy</strong><small>بنحوّل الحلم لكود</small></div></div>
+ <span class="tag">NETWORKING TRACK · COURSE MATERIAL</span>
+ <h1>منهج الشبكات<br>المحاضرتان 19 و20</h1>
+ <p>دليل تعليمي لتصميم شبكة شركة صغيرة وفهم مكوناتها وخدماتها الأساسية، ثم تعلم كيفية رسم الشبكة وتوثيق عناوينها ومراقبة أدائها.</p>
+</div></header>
+<nav><div class="wrap"><a href="#overview">نظرة عامة</a><a href="#l19">المحاضرة 19 · Architecture</a><a href="#l20">المحاضرة 20 · Monitoring</a><a href="#review">المراجعة</a></div></nav>
+<main class="wrap">
+<section class="panel" id="overview">
+<h2>مقدمة المحاضرتين</h2>
+<p>وفق المنهج التفصيلي المرسل، تتناول المحاضرة 19 تصميم شبكة شركة صغيرة وتقسيم الأقسام والخدمات الأساسية. وتتناول المحاضرة 20 رسم الشبكة وتوثيق العناوين ومراقبة الأداء.</p>
+<div class="grid">
+ <div class="tile"><b>المحاضرة 19</b><span class="ltr">Network Services & Architecture</span><br>تصميم شبكة شركة صغيرة، تقسيم الأقسام، والخدمات الأساسية.</div>
+ <div class="tile"><b>المحاضرة 20</b><span class="ltr">Network Monitoring & Documentation</span><br>رسم الشبكة، توثيق العناوين، ومراقبة الأداء.</div>
+</div>
+<div class="callout"><b>المتطلبات السابقة:</b> فهم أساسيات Switching وVLAN وRouting وDHCP وDNS وACL وNetwork Troubleshooting.</div>
+</section>
+
+<section class="lesson" id="l19">
+<div class="lesson-head"><div class="num">LECTURE 19 · المحاضرة التاسعة عشرة</div><h2>Network Services & Architecture</h2><p>التعرف على مكونات شبكة شركة صغيرة وكيفية تنظيم الأجهزة والأقسام والخدمات الأساسية.</p></div>
+<div class="content">
+<h3>1. أهداف المحاضرة</h3>
+<ul><li>فهم معنى Network Architecture وطريقة تنظيم مكونات الشبكة.</li><li>تحديد الاحتياجات الأساسية لشركة صغيرة قبل تصميم الشبكة.</li><li>تقسيم المستخدمين والأقسام إلى شبكات منطقية مناسبة.</li><li>التعرف على الخدمات الأساسية التي تحتاجها الشبكة.</li><li>رسم تصور مبدئي لشبكة شركة صغيرة وشرح مكوناتها.</li></ul>
+<h3>2. ما المقصود بـ Network Architecture؟</h3>
+<p>هي الطريقة التي يتم بها تنظيم مكونات الشبكة وعلاقات الاتصال بينها، مثل أجهزة المستخدمين والسويتشات والراوترات والخوادم ونقاط الوصول والخدمات. التصميم الجيد يراعي احتياجات المؤسسة والأمان وسهولة الإدارة والتوسع.</p>
+<div class="flow"><span>Users & Devices</span><i>→</i><span>Access Switches</span><i>→</i><span>Core / Router</span><i>→</i><span>Services & Internet</span></div>
+<h3>3. خطوات فهم احتياجات الشركة</h3>
+<ol><li>معرفة عدد المستخدمين والأجهزة المتوقعة.</li><li>تحديد الأقسام، مثل الإدارة والموارد البشرية والمبيعات والمعمل.</li><li>تحديد الخدمات المطلوبة: الإنترنت، DNS، DHCP، مشاركة الملفات والطباعة.</li><li>تحديد متطلبات الأمان: من يحتاج الوصول إلى أي خدمة؟</li><li>مراعاة التوسع المستقبلي وسهولة الصيانة.</li></ol>
+<h3>4. المكونات الأساسية لشبكة شركة صغيرة</h3>
+<div class="grid">
+<div class="tile"><b>Router</b>يربط شبكات IP المختلفة ويوجه حركة البيانات إلى الوجهة المناسبة.</div>
+<div class="tile"><b>Switch</b>يربط الأجهزة داخل الشبكة المحلية ويوجه الإطارات وفق عناوين MAC.</div>
+<div class="tile"><b>Access Point</b>يوفر اتصال Wi-Fi للأجهزة اللاسلكية.</div>
+<div class="tile"><b>Server</b>يوفر خدمات مركزية مثل الملفات أو التطبيقات أو DNS وDHCP حسب التصميم.</div>
+<div class="tile"><b>Firewall</b>يطبق سياسات التحكم في حركة البيانات بين الشبكات أو عند حدودها.</div>
+<div class="tile"><b>End Devices</b>أجهزة الموظفين والطابعات والهواتف وأجهزة المعمل.</div>
+</div>
+<h3>5. تقسيم الشركة إلى أقسام</h3>
+<p>يمكن استخدام VLANs لتقسيم الشبكة منطقيًا، بحيث تكون أجهزة كل قسم ضمن شبكة منفصلة. هذا يسهل الإدارة ويساعد على تطبيق سياسات وصول مناسبة. وجود VLAN وحده لا يكفي للسماح بالاتصال بين الأقسام؛ عادةً نحتاج إلى Routing وسياسات تحكم مناسبة.</p>
+<table><thead><tr><th>القسم</th><th>VLAN مثال</th><th>Subnet مثال</th><th>ملاحظات</th></tr></thead><tbody>
+<tr><td>Administration</td><td class="ltr">VLAN 10</td><td class="ltr">192.168.10.0/24</td><td>أجهزة الإدارة.</td></tr>
+<tr><td>Human Resources</td><td class="ltr">VLAN 20</td><td class="ltr">192.168.20.0/24</td><td>أجهزة الموارد البشرية.</td></tr>
+<tr><td>Sales</td><td class="ltr">VLAN 30</td><td class="ltr">192.168.30.0/24</td><td>أجهزة المبيعات.</td></tr>
+<tr><td>Guest Wi-Fi</td><td class="ltr">VLAN 40</td><td class="ltr">192.168.40.0/24</td><td>شبكة الزوار مع عزل مناسب.</td></tr>
+<tr><td>Servers</td><td class="ltr">VLAN 50</td><td class="ltr">192.168.50.0/24</td><td>الخوادم والخدمات الداخلية.</td></tr>
+</tbody></table>
+<p class="muted">هذه عناوين توضيحية للتدريب وليست مخططًا إلزاميًا. يتم اختيار العناوين الفعلية بعد حساب الاحتياج وعدد الأجهزة وسياسة المؤسسة.</p>
+<h3>6. الخدمات الأساسية في الشبكة</h3>
+<table><thead><tr><th>الخدمة</th><th>وظيفتها</th><th>مثال عملي</th></tr></thead><tbody>
+<tr><td>DHCP</td><td>توزيع إعدادات IP تلقائيًا على الأجهزة.</td><td>توصيل جهاز موظف بالشبكة والحصول على IP وGateway وDNS.</td></tr>
+<tr><td>DNS</td><td>تحويل أسماء النطاقات إلى سجلات مثل عناوين IP.</td><td>الوصول إلى خدمة داخلية باستخدام اسمها بدلًا من حفظ عنوان IP.</td></tr>
+<tr><td>File Sharing</td><td>إتاحة الملفات للمستخدمين المصرح لهم.</td><td>مجلد مشترك لفريق العمل.</td></tr>
+<tr><td>Print Services</td><td>تنظيم الوصول إلى الطابعات وإدارة مهام الطباعة.</td><td>طابعة مشتركة لقسم محدد.</td></tr>
+<tr><td>Authentication</td><td>التحقق من هوية المستخدمين وإدارة تسجيل الدخول وفق النظام المستخدم.</td><td>حساب مؤسسي للوصول إلى موارد الشركة.</td></tr>
+<tr><td>Monitoring</td><td>متابعة حالة الأجهزة والروابط والأداء.</td><td>اكتشاف انقطاع رابط أو ارتفاع استخدامه.</td></tr>
+</tbody></table>
+<h3>7. مثال تصميم مبسط لشركة صغيرة</h3>
+<p>لنفترض شركة بها أربعة أقسام، شبكة ضيوف، وخادم داخلي. يمكن أن تتصل أجهزة الأقسام بسويتشات الوصول، ثم تنتقل الحركة عبر طبقة التوجيه إلى الخدمات المسموح بها أو إلى الإنترنت.</p>
+<div class="flow"><span>Admin VLAN 10</span><i>↘</i><span>Access Switch</span><i>→</i><span>Router / L3 Switch</span><i>→</i><span>Firewall</span><i>→</i><span>Internet</span></div>
+<div class="flow"><span>HR VLAN 20</span><i>↗</i><span>Servers VLAN 50</span><i>↗</i><span>Guest VLAN 40</span></div>
+<p>الرسم توضيحي للعلاقات وليس مخطط توصيل نهائيًا. يجب تحديد مكان الجدار الناري والتوجيه والخدمات حسب احتياجات التصميم الفعلية.</p>
+<h3>8. اعتبارات التصميم الجيد</h3>
+<ul><li><b>Scalability:</b> إمكانية إضافة مستخدمين وأقسام دون إعادة بناء الشبكة بالكامل.</li><li><b>Security:</b> فصل الشبكات وتحديد الوصول إلى الخدمات وفق الحاجة.</li><li><b>Availability:</b> تقليل نقاط الفشل والتخطيط لاستمرارية الخدمات.</li><li><b>Performance:</b> اختيار سعات مناسبة للروابط والأجهزة.</li><li><b>Manageability:</b> تسمية الأجهزة وتوثيق الإعدادات والعناوين.</li></ul>
+<div class="callout warning"><b>خطأ شائع:</b> وضع كل أجهزة الشركة في شبكة واحدة قد يجعل الإدارة أصعب ويزيد نطاق الوصول غير الضروري. تقسيم الشبكة يجب أن يستند إلى احتياجات فعلية وسياسات واضحة، لا إلى زيادة عدد VLANs بلا هدف.</div>
+<h3>9. نشاط عملي داخل المعمل</h3>
+<ol><li>ارسم شركة صغيرة تضم ثلاثة أقسام على الأقل.</li><li>حدد الأجهزة التي يحتاجها كل قسم.</li><li>اقترح VLAN وSubnet لكل قسم.</li><li>حدد الخدمات المشتركة التي تحتاجها الأقسام.</li><li>اكتب سياسة بسيطة توضح من يستطيع الوصول إلى خادم الملفات وشبكة الضيوف.</li><li>اشرح كيف تصل الأجهزة إلى الإنترنت.</li></ol>
+<div class="callout good"><b>خلاصة المحاضرة:</b> تصميم الشبكة يبدأ بفهم احتياجات الشركة، ثم تنظيم الأجهزة والأقسام والخدمات، واستخدام التقسيم والسياسات المناسبة لتوفير شبكة قابلة للإدارة والتوسع.</div>
+<h3>10. أسئلة مراجعة</h3>
+<div class="quiz"><ol><li>ما المقصود بـ Network Architecture؟</li><li>ما وظيفة Router وSwitch وAccess Point؟</li><li>لماذا نستخدم VLANs لتقسيم الأقسام؟</li><li>ما الفرق بين DHCP وDNS؟</li><li>لماذا قد نضع الخوادم في VLAN مستقلة؟</li><li>اذكر ثلاثة عوامل يجب مراعاتها عند تصميم شبكة شركة صغيرة.</li><li>هل تقسيم الشبكة إلى VLANs وحده يمنع كل الاتصالات غير المرغوبة؟ وضح.</li></ol></div>
+</div></section>
+
+<section class="lesson" id="l20">
+<div class="lesson-head"><div class="num">LECTURE 20 · المحاضرة العشرون</div><h2>Network Monitoring & Documentation</h2><p>تعلم كيفية توثيق مكونات الشبكة وعناوينها ومتابعة حالتها وأدائها.</p></div>
+<div class="content">
+<h3>1. أهداف المحاضرة</h3>
+<ul><li>فهم أهمية توثيق الشبكة في الإدارة والصيانة.</li><li>التعرف على أنواع الرسومات والمعلومات التي يجب توثيقها.</li><li>إنشاء جدول منظم لعناوين IP والأجهزة.</li><li>فهم أساسيات مراقبة حالة الشبكة وأدائها.</li><li>التعرف على مؤشرات مثل Availability وLatency وBandwidth وPacket Loss.</li></ul>
+<h3>2. ما المقصود بـ Network Documentation؟</h3>
+<p>هو تسجيل المعلومات المهمة عن الشبكة بطريقة منظمة ومحدثة، بحيث يستطيع فريق الدعم فهم مكوناتها وعناوينها واتصالاتها وإعداداتها الأساسية. التوثيق الجيد يقلل وقت استكشاف الأعطال ويساعد في التخطيط للتطوير.</p>
+<h3>3. ماذا نوثق في الشبكة؟</h3>
+<div class="grid">
+<div class="tile"><b>Physical Diagram</b>أماكن الأجهزة والكابلات والمنافذ والاتصالات الفعلية.</div>
+<div class="tile"><b>Logical Diagram</b>الشبكات وVLANs وعلاقات التوجيه والبوابات.</div>
+<div class="tile"><b>IP Address Plan</b>عناوين الشبكات والأجهزة والبوابات وDHCP Pools.</div>
+<div class="tile"><b>Device Inventory</b>أسماء الأجهزة وطرازاتها ومواقعها ووظائفها.</div>
+<div class="tile"><b>Network Services</b>معلومات DHCP وDNS والخوادم والخدمات الأساسية.</div>
+<div class="tile"><b>Change Log</b>سجل التغييرات وتاريخها وسببها ومن نفذها.</div>
+</div>
+<h3>4. Physical Diagram وLogical Diagram</h3>
+<table><thead><tr><th>Physical Diagram</th><th>Logical Diagram</th></tr></thead><tbody>
+<tr><td>يوضح الأجهزة ومواقعها والروابط والكابلات والمنافذ الفعلية.</td><td>يوضح VLANs والشبكات الفرعية والتوجيه وعلاقات الاتصال.</td></tr>
+<tr><td>مفيد عند تتبع كابل أو تحديد منفذ جهاز.</td><td>مفيد عند فهم مسارات الاتصال والسياسات وتقسيم الشبكة.</td></tr>
+</tbody></table>
+<h3>5. مثال جدول توثيق عناوين IP</h3>
+<table><thead><tr><th>اسم الجهاز</th><th>القسم / VLAN</th><th>IP Address</th><th>Gateway</th><th>ملاحظات</th></tr></thead><tbody>
+<tr><td>R1-Gateway</td><td class="ltr">VLAN 10</td><td class="ltr">192.168.10.1</td><td class="ltr">—</td><td>بوابة الشبكة التوضيحية.</td></tr>
+<tr><td>PC-Admin-01</td><td class="ltr">VLAN 10</td><td class="ltr">192.168.10.21</td><td class="ltr">192.168.10.1</td><td>جهاز إدارة.</td></tr>
+<tr><td>PC-HR-01</td><td class="ltr">VLAN 20</td><td class="ltr">192.168.20.21</td><td class="ltr">192.168.20.1</td><td>جهاز موارد بشرية.</td></tr>
+<tr><td>DNS-SRV</td><td class="ltr">VLAN 50</td><td class="ltr">192.168.50.10</td><td class="ltr">192.168.50.1</td><td>خادم DNS توضيحي.</td></tr>
+</tbody></table>
+<p class="muted">العناوين أمثلة تدريبية فقط. يجب التأكد من عدم وجود تعارض IP ومن تطابق القيم مع خطة العناوين الفعلية.</p>
+<h3>6. ما المقصود بـ Network Monitoring؟</h3>
+<p>هو متابعة حالة أجهزة الشبكة وروابطها وخدماتها ومؤشرات الأداء بصورة مستمرة أو دورية، بهدف اكتشاف الأعطال والتدهور مبكرًا وتوفير معلومات تساعد على اتخاذ القرار.</p>
+<h3>7. مؤشرات أساسية لمراقبة الشبكة</h3>
+<table><thead><tr><th>المؤشر</th><th>المعنى</th><th>لماذا يهم؟</th></tr></thead><tbody>
+<tr><td>Availability</td><td>مدى توفر الجهاز أو الخدمة خلال فترة محددة.</td><td>معرفة الانقطاعات ومدى استمرارية الخدمة.</td></tr>
+<tr><td>Latency</td><td>الزمن الذي تستغرقه البيانات للوصول بين نقطتين وفق طريقة القياس.</td><td>ارتفاعه قد يؤثر في التطبيقات التفاعلية.</td></tr>
+<tr><td>Bandwidth</td><td>السعة النظرية أو المتاحة للرابط لنقل البيانات.</td><td>تساعد في تخطيط سعة الاتصال.</td></tr>
+<tr><td>Throughput</td><td>معدل البيانات الفعلي المنقول خلال فترة القياس.</td><td>يوضح الأداء الفعلي للمستخدم.</td></tr>
+<tr><td>Packet Loss</td><td>نسبة الحزم التي لم تصل إلى وجهتها.</td><td>قد تسبب بطئًا أو تقطعًا في التطبيقات.</td></tr>
+<tr><td>CPU / Memory</td><td>استهلاك موارد الجهاز.</td><td>ارتفاع الاستهلاك قد يؤثر على أداء الجهاز وخدماته.</td></tr>
+</tbody></table>
+<h3>8. أدوات وأمثلة للمراقبة</h3>
+<ul><li><b>Ping:</b> اختبار استجابة وجهة باستخدام ICMP عند السماح به.</li><li><b>Traceroute / Tracert:</b> ملاحظة القفزات الظاهرة في مسار الوصول.</li><li><b>SNMP:</b> بروتوكول يمكن استخدامه لجمع معلومات الإدارة والمراقبة من أجهزة الشبكة وفق إعدادات وصلاحيات مناسبة.</li><li><b>Syslog:</b> تجميع رسائل الأحداث والسجلات من الأجهزة والأنظمة.</li><li><b>Dashboard:</b> واجهة تعرض مؤشرات الحالة والأداء والتنبيهات.</li></ul>
+<div class="callout warning"><b>ملاحظة:</b> لا يكفي مؤشر واحد للحكم على صحة الشبكة. مثلًا، نجاح Ping لا يثبت أن كل التطبيقات تعمل، وارتفاع Bandwidth المستخدم لا يعني وحده وجود عطل.</div>
+<h3>9. التنبيهات Thresholds</h3>
+<p>يمكن تحديد حدود تنبيه لمؤشرات معينة، مثل ارتفاع استهلاك رابط أو عدم استجابة جهاز أو زيادة فقد الحزم. ينبغي اختيار الحدود وفق طبيعة الشبكة وخط الأساس الطبيعي للأداء، حتى لا ينتج عدد كبير من التنبيهات غير المفيدة.</p>
+<table><thead><tr><th>الحالة</th><th>مثال على التنبيه</th><th>الإجراء الأولي</th></tr></thead><tbody>
+<tr><td>جهاز غير متاح</td><td>عدم وصول رد من جهاز مراقب.</td><td>التحقق من حالة الجهاز والرابط ومكان القياس.</td></tr>
+<tr><td>Latency مرتفع</td><td>تجاوز زمن الاستجابة خط الأساس المعتاد.</td><td>مقارنة القياسات عبر المسار والوقت.</td></tr>
+<tr><td>Packet Loss</td><td>ارتفاع نسبة الحزم المفقودة.</td><td>فحص الرابط والازدحام وأجهزة الشبكة.</td></tr>
+<tr><td>استهلاك موارد مرتفع</td><td>CPU أو Memory أعلى من الحد المحدد.</td><td>مراجعة العمليات والسجلات وسعة الجهاز.</td></tr>
+</tbody></table>
+<h3>10. أفضل ممارسات التوثيق والمراقبة</h3>
+<ul><li>استخدم أسماء واضحة وثابتة للأجهزة والواجهات.</li><li>احتفظ بمخططات محدثة بعد كل تغيير مهم.</li><li>وثق نطاقات IP والبوابات وVLANs والخدمات.</li><li>حدد من يستطيع الاطلاع على ملفات التوثيق وتعديلها.</li><li>احتفظ بسجلات التغييرات والنسخ الاحتياطية وفق سياسة المؤسسة.</li><li>راجع التنبيهات دوريًا واضبط حدودها لتقليل الإنذارات الكاذبة.</li></ul>
+<h3>11. نشاط عملي داخل المعمل</h3>
+<ol><li>استخدم مخطط الشبكة الذي صممته في المحاضرة 19.</li><li>ارسم Physical Diagram وLogical Diagram منفصلين.</li><li>أنشئ جدولًا للأجهزة وعناوين IP وVLAN والبوابة.</li><li>حدد ثلاثة مؤشرات لمراقبتها في الشبكة.</li><li>اكتب مثالين لتنبيه يمكن أن يفيد مسؤول الشبكة.</li><li>أضف سجل تغيير افتراضيًا يوضح تاريخ التعديل وسببه.</li></ol>
+<div class="callout good"><b>خلاصة المحاضرة:</b> التوثيق يوضح كيف بُنيت الشبكة وكيف تُدار، والمراقبة توضح حالتها وأداءها بمرور الوقت. الاثنان أساسيان للتشغيل والصيانة والتطوير.</div>
+<h3>12. أسئلة مراجعة</h3>
+<div class="quiz"><ol><li>ما الفرق بين Physical Diagram وLogical Diagram؟</li><li>اذكر خمسة عناصر يجب توثيقها في شبكة شركة.</li><li>ما الفرق بين Bandwidth وThroughput؟</li><li>ما المقصود بـ Latency وPacket Loss؟</li><li>ما وظيفة SNMP بصورة عامة؟</li><li>لماذا نحتاج إلى Change Log؟</li><li>لماذا يجب اختيار Thresholds وفق خط أساس للشبكة؟</li></ol></div>
+</div></section>
+
+<section class="panel" id="review">
+<h2>مراجعة تربط المحاضرتين</h2>
+<p>المحاضرة 19 تشرح كيف نخطط لبنية الشبكة وخدماتها، والمحاضرة 20 تشرح كيف نوثق التصميم ونراقب أداءه بعد تشغيله.</p>
+<table><thead><tr><th>المفهوم</th><th>السؤال الأساسي</th></tr></thead><tbody>
+<tr><td>Network Architecture</td><td>كيف ننظم مكونات الشبكة لتلبية احتياجات الشركة؟</td></tr>
+<tr><td>VLANs & Subnets</td><td>كيف نقسم الأقسام وننظم عناوينها؟</td></tr>
+<tr><td>DHCP / DNS</td><td>ما الخدمات الأساسية التي يحتاجها المستخدمون؟</td></tr>
+<tr><td>Network Documentation</td><td>أين نجد مخطط الشبكة وعناوين الأجهزة وتفاصيلها؟</td></tr>
+<tr><td>Monitoring</td><td>كيف نعرف أن الأجهزة والخدمات تعمل بأداء مناسب؟</td></tr>
+<tr><td>Alerts & Logs</td><td>كيف نكتشف التغيرات والأعطال ونتابعها؟</td></tr>
+</tbody></table>
+<h3>مصطلحات أساسية</h3>
+<p><span class="pill">Network Architecture</span><span class="pill">VLAN</span><span class="pill">Subnet</span><span class="pill">DHCP</span><span class="pill">DNS</span><span class="pill">Firewall</span><span class="pill">Documentation</span><span class="pill">Physical Diagram</span><span class="pill">Logical Diagram</span><span class="pill">Monitoring</span><span class="pill">SNMP</span><span class="pill">Syslog</span><span class="pill">Latency</span><span class="pill">Throughput</span><span class="pill">Packet Loss</span></p>
+<h3>مخرجات التعلم المتوقعة</h3>
+<ul><li>يضع تصورًا مبدئيًا لشبكة شركة صغيرة.</li><li>يقترح تقسيمًا منطقيًا للأقسام باستخدام VLANs وSubnets.</li><li>يحدد الخدمات الأساسية التي تحتاجها المؤسسة.</li><li>يرسم مخططًا ماديًا وآخر منطقيًا للشبكة.</li><li>يوثق الأجهزة وعناوين IP والبوابات والخدمات.</li><li>يفسر مؤشرات الأداء الأساسية ويقترح تنبيهات مناسبة.</li></ul>
+<div class="callout"><b>ملاحظة للمدرس وولي الأمر:</b> هذا الملف مادة شرح ومراجعة للمحاضرتين 19 و20 وفق وصف المنهج المرسل. الأمثلة والعناوين الواردة تعليمية وتحتاج إلى مواءمة قبل استخدامها في أي شبكة فعلية.</div>
+</section>
+</main>
+<footer><b>Sunshine T Academy</b><br>بنحوّل الحلم لكود<br><small>Networking Track · Lectures 19 & 20</small></footer>
+</body></html>
